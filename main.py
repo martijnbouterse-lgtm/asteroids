@@ -23,8 +23,7 @@ def main():
 
         screen.fill("black")
 
-        for updatable_member in updatable:
-            updatable_member.update(dt)
+        updatable.update(dt)
 
         for drawable_member in drawable:
             drawable_member.draw(screen)
