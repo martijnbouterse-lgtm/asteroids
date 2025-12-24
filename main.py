@@ -47,7 +47,7 @@ def main():
                 if asteroid_member.collides_with(shot):
                     log_event("asteroid_shot")
                     shot.kill()
-                    asteroid_member.kill()
+                    asteroid_member.split()
 
         for drawable_obj in drawable:
             drawable_obj.draw(screen)
